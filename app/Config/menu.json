@@ -1,0 +1,40 @@
+{
+    "fee": 3500,
+    "schedule": {
+        "Monday": {
+            "breakfast": "Idli, Sambar, Chutney",
+            "lunch": "Rice, Sambar, Poriyal, Rasam",
+            "dinner": "Chapati, Veg Kurma, Rice"
+        },
+        "Tuesday": {
+            "breakfast": "Pongal, Vada, Sambar",
+            "lunch": "Variety Rice (Lemon/Tomato), Papad",
+            "dinner": "Dosa, Chutney, Sambar"
+        },
+        "Wednesday": {
+            "breakfast": "Poori, Potato Masala",
+            "lunch": "Rice, Kara Kuzhambu, Kootu",
+            "dinner": "Chapati, Chana Masala, Rice"
+        },
+        "Thursday": {
+            "breakfast": "Upma, Kesari, Chutney",
+            "lunch": "Rice, Dal, Cabbage Poriyal, Rasam",
+            "dinner": "Idiyappam, Coconut Milk / Kurma"
+        },
+        "Friday": {
+            "breakfast": "Dosa, Sambar, Onion Chutney",
+            "lunch": "Veg Biryani, Onion Raitha, Kurma",
+            "dinner": "Chapati, Paneer Butter Masala"
+        },
+        "Saturday": {
+            "breakfast": "Kichadi, Chutney",
+            "lunch": "Rice, Vatha Kuzhambu, Keerai",
+            "dinner": "Rava Dosa, Tomato Chutney"
+        },
+        "Sunday": {
+            "breakfast": "Masala Dosa, Sambar",
+            "lunch": "Special: Chicken / Paneer Biryani",
+            "dinner": "Parotta, Salna"
+        }
+    }
+}
